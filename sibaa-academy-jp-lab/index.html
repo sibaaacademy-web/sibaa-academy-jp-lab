@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sibaa Academy | 日本語ラボ — Latihan Bahasa Jepang N5 &amp; N4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand" id="brandHome">
+        <div class="brand-mark jp">シ</div>
+        <div>
+          <span class="brand-name">Sibaa Academy</span>
+          <span class="brand-sub">日本語ラボ • N5 &amp; N4</span>
+        </div>
+      </div>
+      <button class="icon-btn" id="themeToggle" aria-label="Ganti tema gelap/terang"></button>
+    </header>
+
+    <main id="appMain"></main>
+  </div>
+
+  <div class="bottom-nav-wrap">
+    <nav class="bottom-nav" aria-label="Navigasi utama">
+      <button class="nav-item active" data-nav="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+        <span>Beranda</span>
+      </button>
+      <button class="nav-item" data-nav="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span>Cari</span>
+      </button>
+      <button class="nav-item" data-nav="quiz">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <span>Kuis</span>
+      </button>
+      <button class="nav-item" data-nav="progress">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+        <span>Progres</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="data/kana.js"></script>
+  <script src="data/n5.js"></script>
+  <script src="data/n4.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
